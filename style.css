@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0a0f1e;
+  color: #e2e8f0;
+}
+
+/* Header */
+#header {
+  transition: background 0.3s ease, backdrop-filter 0.3s ease, box-shadow 0.3s ease;
+}
+
+#header.scrolled {
+  background: rgba(10, 15, 30, 0.85);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(99, 235, 218, 0.1);
+}
+
+.nav-link {
+  position: relative;
+  transition: color 0.2s;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #63ebda;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.nav-link.active {
+  color: #63ebda;
+}
+
+/* Hero */
+.hero-gradient {
+  background: radial-gradient(ellipse at 60% 50%, rgba(99, 235, 218, 0.08) 0%, transparent 60%),
+              radial-gradient(ellipse at 20% 80%, rgba(99, 102, 241, 0.06) 0%, transparent 50%);
+}
+
+.typewriter-cursor::after {
+  content: '|';
+  animation: blink 1s infinite;
+  color: #63ebda;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Glow button */
+.btn-glow {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.btn-glow::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(99, 235, 218, 0.15);
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+}
+
+.btn-glow:hover::before {
+  transform: translateX(0);
+}
+
+.btn-glow:hover {
+  box-shadow: 0 0 20px rgba(99, 235, 218, 0.3);
+}
+
+/* Section fade-in */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in-delay-1 { transition-delay: 0.1s; }
+.fade-in-delay-2 { transition-delay: 0.2s; }
+.fade-in-delay-3 { transition-delay: 0.3s; }
+.fade-in-delay-4 { transition-delay: 0.4s; }
+.fade-in-delay-5 { transition-delay: 0.5s; }
+
+/* Section title */
+.section-title {
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, #63ebda, #6366f1);
+  border-radius: 2px;
+}
+
+/* Skill badge */
+.skill-badge {
+  transition: all 0.25s ease;
+  border: 1px solid rgba(99, 235, 218, 0.15);
+}
+
+.skill-badge:hover {
+  border-color: rgba(99, 235, 218, 0.6);
+  background: rgba(99, 235, 218, 0.08);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(99, 235, 218, 0.1);
+}
+
+/* Project card */
+.project-card {
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.project-card:hover {
+  border-color: rgba(99, 235, 218, 0.3);
+  background: rgba(99, 235, 218, 0.03);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.project-tag {
+  font-size: 0.7rem;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: rgba(99, 235, 218, 0.1);
+  color: #63ebda;
+  border: 1px solid rgba(99, 235, 218, 0.2);
+}
+
+/* About avatar */
+.avatar-ring {
+  background: linear-gradient(135deg, #63ebda, #6366f1);
+  padding: 3px;
+  border-radius: 50%;
+}
+
+/* Contact */
+.contact-link {
+  transition: all 0.25s ease;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.contact-link:hover {
+  border-color: rgba(99, 235, 218, 0.4);
+  background: rgba(99, 235, 218, 0.05);
+  transform: translateY(-3px);
+}
+
+/* Mobile menu */
+#mobile-menu {
+  transition: max-height 0.35s ease, opacity 0.3s ease;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+
+#mobile-menu.open {
+  max-height: 300px;
+  opacity: 1;
+}
+
+/* Hamburger */
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #e2e8f0;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.hamburger.open span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #0a0f1e; }
+::-webkit-scrollbar-thumb { background: rgba(99, 235, 218, 0.3); border-radius: 3px; }

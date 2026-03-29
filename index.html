@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이상익 · 지나의 아빠</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="antialiased">
+
+  <!-- ───────────────────────────── HEADER ───────────────────────────── -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#hero" class="text-lg font-bold tracking-tight">
+        <span class="text-white">이상익</span><span style="color:#63ebda">.</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="#about"    class="nav-link text-sm font-medium text-slate-300 hover:text-white">About</a></li>
+        <li><a href="#skills"   class="nav-link text-sm font-medium text-slate-300 hover:text-white">Skills</a></li>
+        <li><a href="#projects" class="nav-link text-sm font-medium text-slate-300 hover:text-white">Projects</a></li>
+        <li><a href="#contact"  class="nav-link text-sm font-medium text-slate-300 hover:text-white">Contact</a></li>
+        <li>
+          <a href="mailto:ihihi@gomail.com"
+             class="btn-glow text-sm font-medium px-4 py-2 rounded-lg border"
+             style="color:#63ebda; border-color:rgba(99,235,218,0.4)">
+            Hire Me
+          </a>
+        </li>
+      </ul>
+
+      <!-- Hamburger (mobile) -->
+      <button id="hamburger" class="hamburger md:hidden flex flex-col gap-[6px] p-1">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden px-6 pb-4" style="background:rgba(10,15,30,0.95)">
+      <ul class="flex flex-col gap-4 pt-2">
+        <li><a href="#about"    class="mobile-nav text-sm font-medium text-slate-300">About</a></li>
+        <li><a href="#skills"   class="mobile-nav text-sm font-medium text-slate-300">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav text-sm font-medium text-slate-300">Projects</a></li>
+        <li><a href="#contact"  class="mobile-nav text-sm font-medium text-slate-300">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ───────────────────────────── HERO ────────────────────────────── -->
+  <section id="hero" class="hero-gradient min-h-screen flex items-center justify-center pt-20">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <p class="fade-in text-sm font-medium tracking-widest uppercase mb-4" style="color:#63ebda">
+        Welcome to my portfolio
+      </p>
+      <h1 class="fade-in fade-in-delay-1 text-5xl md:text-7xl font-extrabold leading-tight mb-4">
+        안녕하세요, <span style="color:#63ebda">이상익</span>입니다
+      </h1>
+      <h2 class="fade-in fade-in-delay-2 text-xl md:text-2xl font-medium text-slate-400 mb-6 typewriter-cursor" id="role-text">
+        지나의 아빠
+      </h2>
+      <p class="fade-in fade-in-delay-3 text-slate-400 max-w-xl mx-auto leading-relaxed mb-10">
+        사용자 경험을 최우선으로 생각하는 프론트엔드 개발자입니다.<br />
+        아름다운 UI와 빠른 성능 모두를 추구합니다.
+      </p>
+      <div class="fade-in fade-in-delay-4 flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#projects"
+           class="btn-glow px-7 py-3 rounded-xl font-semibold text-sm text-slate-900"
+           style="background:#63ebda">
+          View Projects
+        </a>
+        <a href="#contact"
+           class="btn-glow px-7 py-3 rounded-xl font-semibold text-sm border text-white"
+           style="border-color:rgba(99,235,218,0.4)">
+          Contact Me
+        </a>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="fade-in fade-in-delay-5 mt-20 flex justify-center">
+        <div class="flex flex-col items-center gap-1 opacity-40">
+          <span class="text-xs tracking-widest uppercase">scroll</span>
+          <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────────── ABOUT ───────────────────────────── -->
+  <section id="about" class="py-28">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <!-- Avatar -->
+        <div class="fade-in flex justify-center">
+          <div class="avatar-ring w-64 h-64">
+            <div class="w-full h-full rounded-full bg-slate-800 flex items-center justify-center overflow-hidden">
+              <span class="text-8xl select-none">👤</span>
+            </div>
+          </div>
+        </div>
+        <!-- Text -->
+        <div>
+          <p class="fade-in text-sm font-medium tracking-widest uppercase mb-3" style="color:#63ebda">About Me</p>
+          <h2 class="fade-in fade-in-delay-1 section-title text-3xl font-bold mb-8">Who am I?</h2>
+          <p class="fade-in fade-in-delay-2 text-slate-400 leading-relaxed mb-4">
+            안녕하세요! 저는 <strong class="text-white">이상익</strong>입니다. 지나의 아빠로서 매일 새로운 것을 배우고 성장하는 삶을 살고 있습니다.
+          </p>
+          <p class="fade-in fade-in-delay-3 text-slate-400 leading-relaxed mb-4">
+            React와 TypeScript를 주력으로 사용하며, 디자인 시스템 구축과 성능 최적화에 관심이 많습니다. 사용자가 느끼는 작은 디테일 하나하나가 큰 차이를 만든다고 믿습니다.
+          </p>
+          <p class="fade-in fade-in-delay-4 text-slate-400 leading-relaxed">
+            코드 외에는 새로운 카페 탐방, 독서, 오픈소스 기여를 즐깁니다. 함께 성장하는 개발 문화를 지향합니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────────── SKILLS ──────────────────────────── -->
+  <section id="skills" class="py-28" style="background:rgba(255,255,255,0.01)">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="fade-in text-sm font-medium tracking-widest uppercase mb-3" style="color:#63ebda">Tech Stack</p>
+        <h2 class="fade-in fade-in-delay-1 section-title text-3xl font-bold mx-auto" style="display:inline-block">Skills</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Frontend -->
+        <div class="fade-in">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-500 mb-5">Frontend</h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">HTML5</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">CSS3</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">JavaScript</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">TypeScript</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">React</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">Next.js</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="fade-in fade-in-delay-1">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-500 mb-5">Tools & DevOps</h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">Git</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">GitHub</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">Figma</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">Vite</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">Vercel</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="fade-in fade-in-delay-2">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-500 mb-5">Backend / etc.</h3>
+          <div class="flex flex-wrap gap-3">
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">Node.js</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">REST API</span>
+            <span class="skill-badge px-4 py-2 rounded-lg text-sm font-medium text-slate-300 bg-slate-800">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ──────────────────────────── PROJECTS ─────────────────────────── -->
+  <section id="projects" class="py-28">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="fade-in text-sm font-medium tracking-widest uppercase mb-3" style="color:#63ebda">Portfolio</p>
+        <h2 class="fade-in fade-in-delay-1 section-title text-3xl font-bold mx-auto" style="display:inline-block">Projects</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="fade-in project-card rounded-2xl overflow-hidden">
+          <div class="h-44 flex items-center justify-center text-5xl"
+               style="background:linear-gradient(135deg,rgba(99,235,218,0.1),rgba(99,102,241,0.1))">
+            🛒
+          </div>
+          <div class="p-6">
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span class="project-tag">React</span>
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">Tailwind</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2">ShopFlow</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+              React 기반 이커머스 플랫폼. 장바구니, 결제 플로우, 반응형 UI를 구현했습니다.
+            </p>
+            <div class="flex gap-3">
+              <a href="#" class="text-sm font-medium hover:underline" style="color:#63ebda">
+                Live Demo →
+              </a>
+              <a href="#" class="text-sm font-medium text-slate-500 hover:text-slate-300">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="fade-in fade-in-delay-1 project-card rounded-2xl overflow-hidden">
+          <div class="h-44 flex items-center justify-center text-5xl"
+               style="background:linear-gradient(135deg,rgba(99,102,241,0.1),rgba(168,85,247,0.1))">
+            📝
+          </div>
+          <div class="p-6">
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">MDX</span>
+              <span class="project-tag">Vercel</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2">DevBlog</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+              Next.js + MDX로 만든 개인 기술 블로그. SEO 최적화와 다크모드를 지원합니다.
+            </p>
+            <div class="flex gap-3">
+              <a href="#" class="text-sm font-medium hover:underline" style="color:#63ebda">
+                Live Demo →
+              </a>
+              <a href="#" class="text-sm font-medium text-slate-500 hover:text-slate-300">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="fade-in fade-in-delay-2 project-card rounded-2xl overflow-hidden">
+          <div class="h-44 flex items-center justify-center text-5xl"
+               style="background:linear-gradient(135deg,rgba(245,158,11,0.08),rgba(239,68,68,0.08))">
+            🎯
+          </div>
+          <div class="p-6">
+            <div class="flex flex-wrap gap-2 mb-3">
+              <span class="project-tag">React</span>
+              <span class="project-tag">Zustand</span>
+              <span class="project-tag">Node.js</span>
+            </div>
+            <h3 class="text-lg font-bold mb-2">TaskBoard</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+              드래그 앤 드롭 칸반 보드. 실시간 협업과 팀원 초대 기능을 지원합니다.
+            </p>
+            <div class="flex gap-3">
+              <a href="#" class="text-sm font-medium hover:underline" style="color:#63ebda">
+                Live Demo →
+              </a>
+              <a href="#" class="text-sm font-medium text-slate-500 hover:text-slate-300">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ──────────────────────────── CONTACT ──────────────────────────── -->
+  <section id="contact" class="py-28" style="background:rgba(255,255,255,0.01)">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <p class="fade-in text-sm font-medium tracking-widest uppercase mb-3" style="color:#63ebda">Get In Touch</p>
+      <h2 class="fade-in fade-in-delay-1 section-title text-3xl font-bold mb-4 mx-auto" style="display:inline-block">Contact</h2>
+      <p class="fade-in fade-in-delay-2 text-slate-400 max-w-md mx-auto mt-8 mb-12">
+        새로운 기회나 협업 제안을 환영합니다.<br />언제든지 편하게 연락해 주세요.
+      </p>
+
+      <div class="fade-in fade-in-delay-3 flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="mailto:ihihi@gomail.com"
+           class="contact-link flex items-center gap-3 px-7 py-4 rounded-xl bg-slate-800/50">
+          <svg class="w-5 h-5" style="color:#63ebda" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+              d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+          <span class="text-sm font-medium text-slate-300">ihihi@gomail.com</span>
+        </a>
+
+        <a href="https://github.com/robinlee"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-link flex items-center gap-3 px-7 py-4 rounded-xl bg-slate-800/50">
+          <svg class="w-5 h-5" style="color:#63ebda" fill="currentColor" viewBox="0 0 24 24">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483
+              0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466
+              -.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832
+              .092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688
+              -.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115
+              2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595
+              1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012
+              2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span class="text-sm font-medium text-slate-300">github.com/robinlee</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ──────────────────────────── FOOTER ───────────────────────────── -->
+  <footer class="py-8 text-center text-slate-600 text-sm border-t" style="border-color:rgba(255,255,255,0.05)">
+    <p>© 2026 이상익. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
